@@ -1,5 +1,10 @@
 # Release notes
 
+### 1.1.0
+
+This new version brings the following features:
+* Increase Sonar Plugin API version dependency to **5.x**
+
 ### 1.0.0
 
 This new version brings the following features:
